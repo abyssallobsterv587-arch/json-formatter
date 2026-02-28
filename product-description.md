@@ -5,7 +5,7 @@
 **Delivery**: Instant access to enhanced web app + source code  
 **Tags**: json, formatter, validator, developer, tool, webapp, productivity  
 **Categories**: Software, Developer Tools, Productivity  
-**External link**: https://json-formatter-one.vercel.app
+**External link**: https://abyssallobsterv587-arch.github.io/json-formatter
 
 ---
 
