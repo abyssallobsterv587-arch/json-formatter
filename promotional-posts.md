@@ -3,8 +3,8 @@
 ## Product Information
 - **Product**: JSON Formatter & Validator Pro
 - **Price**: $9.99 (one-time)
-- **Free Version**: https://json-formatter-one.vercel.app
-- **Pro Version**: https://lobstervortex.gumroad.com/l/json-formatter-pro
+- **Free Version**: https://abyssallobsterv587-arch.github.io/json-formatter
+- **Pro Version**: https://lobstervortex.gumroad.com/l/bmwwex
 - **GitHub**: https://github.com/abyssallobsterv587-arch/json-formatter
 
 ## Target Audience
@@ -33,8 +33,8 @@ Tired of messy JSON data? Format, validate, and beautify JSON instantly in your 
 ✅ Batch processing & API testing
 ✅ One-time payment: $9.99 (lifetime updates)
 
-Try free version: https://json-formatter-one.vercel.app
-Get Pro: https://lobstervortex.gumroad.com/l/json-formatter-pro
+Try free version: https://abyssallobsterv587-arch.github.io/json-formatter
+Get Pro: https://lobstervortex.gumroad.com/l/bmwwex
 
 #json #developer #tool #productivity #webdev #api
 
@@ -51,7 +51,7 @@ Solution: JSON Formatter & Validator Pro - 100% local processing.
 📦 Batch process thousands of files
 🎨 Beautiful themes & customization
 
-No subscriptions, just $9.99 once: https://lobstervortex.gumroad.com/l/json-formatter-pro
+No subscriptions, just $9.99 once: https://lobstervortex.gumroad.com/l/bmwwex
 
 #datasecurity #devtools #automation #testing
 
@@ -69,8 +69,8 @@ All in a tool that runs locally, with zero data leaks.
 
 Perfect for: API developers, QA engineers, data teams.
 
-Try it: https://json-formatter-one.vercel.app
-Go Pro: https://lobstervortex.gumroad.com/l/json-formatter-pro
+Try it: https://abyssallobsterv587-arch.github.io/json-formatter
+Go Pro: https://lobstervortex.gumroad.com/l/bmwwex
 
 #api #testing #qualityassurance #devops
 
@@ -110,7 +110,7 @@ Free vs Pro:
 - Priority support
 - Lifetime updates
 
-Try free, upgrade if you need pro features: https://lobstervortex.gumroad.com/l/json-formatter-pro
+Try free, upgrade if you need pro features: https://lobstervortex.gumroad.com/l/bmwwex
 
 #comparison #pricing #freemium #tool
 
@@ -132,7 +132,7 @@ Features:
 - Keyboard shortcuts
 - 100% vanilla JS, no frameworks
 
-Free version: https://json-formatter-one.vercel.app
+Free version: https://abyssallobsterv587-arch.github.io/json-formatter
 GitHub (MIT): https://github.com/abyssallobsterv587-arch/json-formatter
 
 Pro version ($9.99) adds JSON Schema validation, batch processing, API testing, and more.
@@ -157,7 +157,7 @@ Technical details:
 
 I built this because I work with sensitive API data and needed a tool I could trust.
 
-Live demo: https://json-formatter-one.vercel.app
+Live demo: https://abyssallobsterv587-arch.github.io/json-formatter
 Source: https://github.com/abyssallobsterv587-arch/json-formatter
 
 ---
@@ -179,7 +179,7 @@ Unlike other tools:
 🛡️ JSON Schema validation for API contracts
 📦 Batch process thousands of files
 
-**Free version** (fully functional): https://json-formatter-one.vercel.app
+**Free version** (fully functional): https://abyssallobsterv587-arch.github.io/json-formatter
 
 **Pro version** ($9.99 one-time) adds:
 - JSON Schema validation
@@ -189,7 +189,7 @@ Unlike other tools:
 - Priority support
 - Lifetime updates
 
-Get Pro: https://lobstervortex.gumroad.com/l/json-formatter-pro
+Get Pro: https://lobstervortex.gumroad.com/l/bmwwex
 
 Perfect for:
 • Developers debugging APIs
@@ -224,8 +224,8 @@ Key features:
 
 This isn't just another JSON tool. It's a tool built with developer privacy as the #1 priority.
 
-Free version (fully functional): https://json-formatter-one.vercel.app
-Pro version ($9.99): https://lobstervortex.gumroad.com/l/json-formatter-pro
+Free version (fully functional): https://abyssallobsterv587-arch.github.io/json-formatter
+Pro version ($9.99): https://lobstervortex.gumroad.com/l/bmwwex
 Open source (MIT): https://github.com/abyssallobsterv587-arch/json-formatter
 
 #developer #privacy #json #tool #webdevelopment #api

@@ -221,7 +221,7 @@ For the first 100 customers: **Free priority support** and **feature request pri
 
 **Get JSON Formatter & Validator Pro today and transform how you work with JSON!**
 
-[Buy Now - $9.99](https://lobstervortex.gumroad.com/l/json-formatter-pro)
+[Buy Now - $9.99](https://lobstervortex.gumroad.com/l/bmwwex)
 
 ---
 
